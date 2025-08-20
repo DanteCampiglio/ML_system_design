@@ -1,0 +1,121 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36" version="28.1.0">
+  <diagram name="Página-1" id="1IklpQwgenzkUR8ATBCl">
+    <mxGraphModel dx="1779" dy="596" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-2" value="Historical Orders" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
+          <mxGeometry x="20" y="40" width="60" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-3" value="Restauran Characteristict" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
+          <mxGeometry x="20" y="140" width="60" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-4" value="S3" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
+          <mxGeometry x="130" y="90" width="60" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-7" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="92" y="192" as="sourcePoint" />
+            <mxPoint x="130" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-9" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="84" y="86" as="sourcePoint" />
+            <mxPoint x="120" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-10" value="DWH&amp;nbsp;&lt;div&gt;Redshift&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
+          <mxGeometry x="230" y="90" width="60" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-11" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=52.5;entryPerimeter=0;" edge="1" parent="1" target="ToBSYYWTxjD2zwOZ1prD-10">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="196" y="143" as="sourcePoint" />
+            <mxPoint x="234" y="101" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-13" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=52.5;entryPerimeter=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="296" y="138" as="sourcePoint" />
+            <mxPoint x="330" y="138" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-14" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1350" y="668" as="sourcePoint" />
+            <mxPoint x="1400" y="618" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-15" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1200" y="80" as="sourcePoint" />
+            <mxPoint x="339.9999999999998" y="80.00000000000003" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="400" y="80" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-16" value="Sagemaker" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="630" y="50" width="137" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-18" value="&#xa;&#xa;&#xa;&#xa;&#xa;Data &#xa;Prepocessing&#xa;( cleaning, missing values,normalization , etc)" style="swimlane;startSize=0;" vertex="1" parent="1">
+          <mxGeometry x="350" y="100" width="310" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-20" value="&#xa;&#xa;&#xa;&#xa;&#xa;Feature Engineering" style="swimlane;startSize=0;" vertex="1" parent="1">
+          <mxGeometry x="730" y="100" width="130" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-21" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="668" y="140" as="sourcePoint" />
+            <mxPoint x="721.0000000000002" y="138.72596153846155" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-22" value="&#xa;&#xa;&#xa;Modelling(&#xa; RF , GB)" style="swimlane;startSize=0;" vertex="1" parent="1">
+          <mxGeometry x="950" y="90" width="250" height="165" as="geometry" />
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-29" value="key aspects" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="ToBSYYWTxjD2zwOZ1prD-22">
+          <mxGeometry x="80" y="50" width="141" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-31" value="target defintion" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="ToBSYYWTxjD2zwOZ1prD-29">
+          <mxGeometry y="30" width="141" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-32" value="opt parameter&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="ToBSYYWTxjD2zwOZ1prD-29">
+          <mxGeometry y="60" width="141" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-23" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="870" y="130" as="sourcePoint" />
+            <mxPoint x="940" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-44" value="Dashboard solution" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="95" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-45" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1206" y="134.23" as="sourcePoint" />
+            <mxPoint x="1320" y="134" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-46" value="" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <mxPoint x="60" y="400" as="sourcePoint" />
+            <mxPoint x="1445.333251953125" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-47" value="Monitorng&amp;nbsp;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="700" y="350" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-48" value="DQ Control Input data ( data drift)" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="230" y="440" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-49" value="Control metrics output" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="350" y="440" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ToBSYYWTxjD2zwOZ1prD-50" value="Alert&amp;nbsp;&lt;div&gt;Cloudwatch +&lt;/div&gt;&lt;div&gt;SNS&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="480" y="440" width="80" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
